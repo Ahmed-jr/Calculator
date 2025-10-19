@@ -1,0 +1,22 @@
+#dataInput{
+  text-align: right;
+}
+
+.contStyle{
+  width: 400px;
+  height: 400px;
+  margin: 0 auto;
+}
+
+.equalBtn{
+  display: block;
+  height: 210px;
+  width: 45px;
+  margin: 5px 0;
+}
+
+.squareBtn{
+  width: 45px;
+  height: 45px;
+  margin: 5px 0;
+}
